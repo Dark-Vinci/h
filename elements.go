@@ -46,8 +46,36 @@ func (e *Element) Style(style StyleRule) *Element {
 	return e
 }
 
+func (e *Element) StyleIf(condition bool, style StyleRule) *Element {
+	if !condition {
+		return e
+	}
+
+	e.attributes["style"] = fmt.Sprintf("%s \n %s", e.attributes["style"], style.String())
+
+	return e
+}
+
 func (e *Element) Children(value []Node) *Element {
 	e.children = append(e.children, value...)
+	return e
+}
+
+func (e *Element) ChildrenIf(condition bool, value []Node) *Element {
+	if !condition {
+		return e
+	}
+
+	e.children = append(e.children, value...)
+	return e
+}
+
+func (e *Element) TextIf(condition bool, value string) *Element {
+	if !condition {
+		return e
+	}
+
+	e.attributes["text"] = value
 	return e
 }
 

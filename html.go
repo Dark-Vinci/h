@@ -78,6 +78,24 @@ func H3(text string) *Element {
 	}
 }
 
+func H4(text string) *Element {
+	return &Element{
+		tag: "h4",
+	}
+}
+
+func H5(text string) *Element {
+	return &Element{
+		tag: "h5",
+	}
+}
+
+func H6(text string) *Element {
+	return &Element{
+		tag: "h6",
+	}
+}
+
 func Button(text string) *Element {
 	return &Element{
 		tag: "button",
@@ -125,4 +143,38 @@ func A() *Element {
 	return &Element{
 		tag: "a",
 	}
+}
+
+func Area() *Element {
+	return &Element{
+		tag: "araa",
+	}
+}
+
+func Svg() *Element {
+	return &Element{
+		tag: "svg",
+	}
+}
+
+func Canvas() *Element {
+	return &Element{
+		tag: "canvas",
+	}
+}
+
+func Figure() *Element {
+	return &Element{
+		tag: "figure",
+	}
+}
+
+func Picture() *Element {
+	return &Element{
+		tag: "picture",
+	}
+}
+
+func Nav() *Element {
+	return &Element{}
 }
